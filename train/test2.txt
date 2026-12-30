@@ -1,0 +1,50 @@
+mình có đôi tạ đơn với tấm thảm, muốn tập mông | H:db W:glute
+phòng xịn lắm máy gì cũng có, muốn tập vai sau với lưng giữa | H:gall W:dP,mid
+tay trước tay sau đều muốn tập, có dây cáp | H:cable W:bi,tri
+hôm nay chân cẳng mỏi rồi, cho mình tập ngực đi | P:leg W:chest
+em nữ, muốn mông với đùi sau, có tạ đòn và ghế | H:bb,bench W:glute,ham
+nhà chỉ có mỗi cây xà | H:bar
+đầu gối phải hay kêu, vẫn muốn tập chân | P:knee W:leg
+muon tap nguc tren, may day nguc hong roi, con ta don va ghe | W:cU N:mChest H:db,bench
+phong k co cap, tap tay sau bang gi | N:cable W:tri
+cho em 4 bài tập xô, có máy kéo xô và máy chèo | W:lat H:mPull,mRow
+lưng trên mỏng quá, tập với cáp | W:mid H:cable
+đang bị viêm khuỷu, tránh bài tay sau, tập vai thôi | P:elbow X:tri W:sh
+buổi đẩy hôm nay có máy đẩy ngực, máy đẩy vai, cáp | W:push H:mChest,mSh,cable
+bắp chân lên chậm, phòng có máy nhón gót ngồi thôi | W:calf H:mCSe
+muốn tập cả người trong 1 tiếng, đủ đồ | W:full H:gall
+tập lưng nhưng đừng đụng lưng dưới | W:back X:low
+có rack, tạ đòn, muốn đùi to | H:rack,bb W:leg
+hôm trước tập lưng, bữa nay ngực với bụng | X:back W:chest,abs
+máy móc đùi với đá đùi có, máy đạp đùi thì không, tập chân | H:legcurl,mLE N:mLP W:leg
+vai trước to rồi, giờ muốn vai giữa vai sau | W:dA,dL,dP
+cổ tay hơi nhức, muốn tập lưng | P:wrist W:back
+mình thích dùng tạ đơn hơn máy, cho bài ngực giữa | H:db W:cM
+ghế ưỡn lưng 45 độ có, muốn khỏe lưng dưới | H:hyper W:low
+nay 30 phút thôi, bụng, có cáp với xà đơn | W:abs H:cable,bar
+cầu vai và bắp tay, tạ đơn | W:trap,bi H:db
+just a barbell in my garage, want to train back | H:bb W:back
+can you build me a chest day, i have cables, a bench and dumbbells | W:chest H:cable,bench,db
+my gym's leg press broke, i still want quads, there's a leg extension | N:mLP W:quad H:mLE
+sore lower back so nothing heavy, shoulders and biceps | P:low W:sh,bi
+looking for glute exercises, hip abductor and cable machine are free | W:glute H:mAb,cable
+i hate barbells, use dumbbells, train legs | N:bb H:db W:leg
+only 3 exercises, triceps, there are cables | W:tri H:cable
+upper chest is lagging, incline bench and dumbbells available | W:cU H:bench,db
+my left elbow is injured, train my back | P:elbow W:back
+no machines at all, just a pull-up bar, lats and abs | H:bar W:lat,abs
+calves and hamstrings, lying leg curl and standing calf raise | W:calf,ham H:mLC,mCS
+preacher curl is taken, still want biceps, have cables | N:mPre W:bi H:cable
+skip arms, do back and rear delts, full gym | X:arm W:back,dP H:gall
+want a bigger butt, have a barbell and bench | W:glute H:bb,bench
+shoulder is hurting when i press, so lower body today | P:sh W:leg
+row machine, pulldown, seated cable row, pull day | H:mRow,mPull,cRow W:pull
+inner chest and side delts using cables | W:cM,dL H:cable
+rack and barbell are both taken, train quads with leg press | N:rack,bb W:quad H:mLP
+knees are bad, hamstrings please, seated leg curl works | P:knee W:ham H:mSC
+traps are small, dumbbells only | W:trap H:db
+full body with cables and dumbbells in 40 minutes | W:full H:cable,db
+my wrist hurts, biceps and triceps, cable station | P:wrist W:bi,tri H:cable
+hôm nay chest với tricep, gym có pec deck với cable | W:chest,tri H:mPec,cable
+muốn tập back, không có lat pulldown, có xà | W:back N:mPull H:bar
+leg day nhưng đau gối, có leg curl với hip abduction | W:leg P:knee H:legcurl,mAb

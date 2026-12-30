@@ -1,0 +1,60 @@
+phòng tập gần trường có tạ đơn, tạ đòn, ghế và khung rack, mình muốn tập ngực với vai | H:db,bb,bench,rack W:chest,sh
+hôm nay mình định tập lưng xô và tay trước | W:lat,bi
+có máy cáp thôi à, làm sao để ngực dưới rõ hơn | H:cable W:cL
+em đau thắt lưng nên không dám squat, cho em bài đùi trước | P:low W:quad
+phòng hết máy đạp đùi rồi, còn máy đá đùi trước, tập chân | N:mLP H:mLE W:leg
+nha chi co ta don, muon tap vai va tay sau | H:db W:sh,tri
+muon to mong, phong co may dang hong va cap | H:mAb,cable W:glute
+bữa nay tập tay, vai đang nhức nên tránh | W:arm P:sh
+mình thích tập xà, có xà đơn ngoài công viên, muốn lưng rộng | H:bar W:lat
+đau khuỷu tay trái, muốn tập tay sau nhẹ nhàng | P:elbow W:tri
+gym mình đủ hết máy, cho lịch buổi kéo 50 phút | H:gall W:pull
+không có ghế, chỉ có tạ đơn thì tập ngực được không | N:bench H:db W:chest
+vai ngang của em nhỏ, cho 3 bài vai giữa | W:sh,dL
+tập bụng mỗi ngày được không, nhà có xà | H:bar W:abs
+mình vừa tập ngực hôm qua, nay muốn đánh chân với mông | X:chest W:leg,glute
+có chèo cáp ngồi, kéo xô, máy chèo tì ngực. muốn lưng dày | H:cRow,mPull,mRow W:mid
+goi phai dau, muon tap dui sau voi mong | P:knee W:ham,glute
+cho mình bài cầu vai với vai sau, dùng tạ đơn và cáp | H:db,cable W:trap,dP
+phòng có pec deck, chest press, shoulder press machine, nay push day | H:mPec,mChest,mSh W:push
+bắp chuối mình nhỏ xíu, phòng có máy nhón gót đứng | H:mCS W:calf
+muốn sáu múi, chỉ có cáp | H:cable W:abs
+muốn tập full body 3 buổi 1 tuần với tạ đơn | H:db W:full
+đừng cho bài vai, chỉ ngực và tay sau thôi | X:sh W:chest,tri
+smith thì không có, có barbell với rack, tập đùi | H:bb,rack W:leg
+máy cuốn tay hư rồi, muốn to chuột | N:mPre W:bi
+ngực giữa với ngực trên, có cáp chỉnh độ cao và ghế | H:cable,bench W:cM,cU
+nay tập gì cũng được miễn không đụng tới chân | X:leg
+mình bị đau lưng dưới, muốn tập lưng trên thôi | P:low W:mid
+có 40 phút, tạ đơn, ghế, muốn tập ngực trên với tay sau | H:db,bench W:cU,tri
+tập thân dưới, có đạp đùi, móc đùi ngồi, nhón gót ngồi | H:mLP,mSC,mCSe W:leg
+my gym has a leg press, hamstring curl and calf raise machine. lower body day | H:mLP,legcurl,calfm W:leg
+want to grow my upper chest, only dumbbells at home | H:db W:cU
+my right shoulder is bothering me, give me something for legs and abs | P:sh W:leg,abs
+barbell, rack, bench, that's all we have. chest and back | H:bb,rack,bench W:chest,back
+what are good tricep exercises without cables | N:cable W:tri
+everything is available, i want side delts and rear delts | H:gall W:dL,dP
+pull day, no pull up bar | N:bar W:pull
+bad knees, need quads and glutes work | P:knee W:quad,glute
+glutes and hamstrings with a barbell and a bench | H:bb,bench W:glute,ham
+i have a cable crossover, want lower chest and triceps | H:cable W:cL,tri
+forearms aside, just biceps with dumbbells | H:db W:bi
+don't include calves, leg workout with leg extension and leg press | X:calf H:mLE,mLP W:leg
+hotel gym: dumbbells, one bench, a cable tower. full body | H:db,bench,cable W:full
+my elbows ache when doing extensions, triceps please | P:elbow W:tri
+i trained back yesterday, today shoulders and traps | X:back W:sh,trap
+the lat pulldown is always taken, back width | N:mPull W:lat
+we lack a rack but have a barbell, quads | N:rack H:bb W:quad
+core and lower back, there is a roman chair | H:hyper W:abs,low
+hip abduction machine and cables for glutes, 30 minutes | H:mAb,cable W:glute
+biceps, preacher curl machine and dumbbells available | H:mPre,db W:bi
+no legs today please, only upper body | X:leg W:upper
+i strained my lower back last week, want chest and arms | P:low W:chest,arm
+chest press machine, shoulder press machine, pec deck: chest and shoulders | H:mChest,mSh,mPec W:chest,sh
+six pack with just a pull-up bar | H:bar W:abs
+skinny calves, standing calf raise machine available | H:mCS W:calf
+mid back thickness, chest supported row and seated cable row | H:mRow,cRow W:mid
+have full rack of dumbbells and adjustable bench, train shoulders | H:db,bench W:sh
+wrist pain, want to do chest | P:wrist W:chest
+gym has all machines except the leg press, quads and hamstrings | H:gall N:mLP W:quad,ham
+tập back với bicep, gym có cable với dumbbell, tối đa 5 bài | H:cable,db W:back,bi

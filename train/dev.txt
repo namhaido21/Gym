@@ -1,0 +1,36 @@
+phòng mình có mấy cục tạ đơn với cái ghế thôi, tập ngực kiểu gì | H:db,bench W:chest
+nay đánh lưng với tay trước nha, phòng full máy | H:gall W:back,bi
+em bị đau vai phải, vẫn muốn tập ngực thì sao | P:sh W:chest
+gym chỗ mình không có máy kéo xô, muốn lưng rộng ra | N:mPull W:lat
+co cap voi xa don, muon tap xo | H:cable,bar W:lat
+hôm qua tập chân rồi, hôm nay thân trên đi | X:leg W:upper
+tay sau của mình yếu quá, có cáp thôi | H:cable W:tri
+lưng dưới hay nhức, cho bài mông với đùi sau | P:low W:glute,ham
+mình muốn vai to ra mà khuỷu tay đang đau | W:sh P:elbow
+có leg press, leg extension, móc đùi nằm. 45 phút | H:mLP,mLE,mLC
+push day, gym có đủ thứ trừ rack | H:gall N:rack W:push
+bụng với bắp chân, tập ở nhà có mỗi xà đơn | H:bar W:abs,calf
+đầu gối mình không ổn lắm, tập đùi trước được không | P:knee W:quad
+ngực trên hơi lép, có ghế dốc với tạ đơn | H:bench,db W:cU
+k có tạ đòn, tập đùi sau với gì | N:bb W:ham
+muốn tập vai giữa và vai sau, dàn cáp với tạ đơn đều có | H:cable,db W:dL,dP
+mình mới tập, toàn thân, máy nào cũng có | H:gall W:full
+cổ tay đau, muốn to bắp tay | P:wrist W:bi
+tập chân nhưng khỏi bắp chân | W:leg X:calf
+máy ép ngực đang hỏng, có cáp với máy đẩy ngực | N:mPec H:cable,mChest
+i only have dumbbells and a bench, want bigger chest | H:db,bench W:chest
+leg day but my knees hurt | W:leg P:knee
+no squat rack here, what can i do for quads | N:rack W:quad
+got cables and a pull up bar. back and biceps please | H:cable,bar W:back,bi
+my lower back is sore, still want to train glutes | P:low W:glute
+the pec deck is broken, chest and triceps today | N:mPec W:chest,tri
+full gym, 60 minutes, push | H:gall W:push
+shoulder pain on my left side, chest workout | P:sh W:chest
+i want wider lats, there is a pulldown machine and dumbbells | H:mPull,db W:lat
+train arms with only a barbell | H:bb W:arm
+upper body no shoulders | W:upper X:sh
+hamstrings and calves, we have a seated leg curl | H:mSC W:ham,calf
+no equipment except dumbbells, abs | H:db W:abs
+elbow tendonitis, want biceps | P:elbow W:bi
+rear delts are lagging, cable machine available | H:cable W:dP
+i did chest yesterday so back today | X:chest W:back

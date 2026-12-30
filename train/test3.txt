@@ -1,0 +1,20 @@
+phòng có máy smith với hack squat, tập chân | H:mSmith,mHack W:leg
+muốn tập đùi trong, có máy khép đùi | W:inn H:mAd
+có máy gập bụng với máy xoay eo, tập bụng | H:mCrunch,mTorso W:abs
+smith machine and a bench, chest | H:mSmith,bench W:chest
+phòng có smith đôi, muốn tập ngực dưới | H:mDual W:cL
+dip bars and a pull-up bar at the park, upper body | H:chair,bar W:upper
+co xa kep, muon tap tay sau voi nguc duoi | H:chair W:tri,cL
+hack squat is broken, train quads with the seated leg press | N:mHack H:mLPh W:quad
+máy đạp đùi ngồi có, máy móc đùi đứng có, tập đùi trước đùi sau | H:mLPh,mStand W:quad,ham
+no smith machine, just an adductor machine, inner thighs | N:mSmith H:mAd W:inn
+vai giữa, phòng có máy dang tay | W:dL H:mLat
+tricep machine and arm curl machine, arm day | H:mTri,mCurl W:arm
+ghế dốc xuống với tạ đòn, ngực dưới | H:bDec,bb W:cL
+lower back is weak, there is a back extension machine | H:mBack W:low
+incline chest press machine available, upper chest | H:mInc W:cU
+máy smith hỏng rồi, có máy squat, tập đùi trước | N:mSmith H:mSquat W:quad
+rotary torso and ab bench for abs | H:mTorso,abB W:abs
+đau gối, có máy khép đùi với máy dạng hông, tập mông | P:knee H:mAd,mAb W:glute
+muốn mông to, có smith với máy đạp đùi | W:glute H:mSmith,mLP
+sit up bench at home, six pack | H:abB W:abs
